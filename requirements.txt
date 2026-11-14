@@ -1,0 +1,14 @@
+kanren
+torch
+ipykernel
+torchvision
+numpy
+scikit-learn
+pandas 
+matplotlib
+seaborn
+plotly
+nbformat>=4.2.0
+PyYAML
+requests
+uv
