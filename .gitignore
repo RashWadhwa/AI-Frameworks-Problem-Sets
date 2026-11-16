@@ -218,3 +218,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Downloaded datasets
+/Week5/data/
+/Week5/corpus/
+/Week5/metadata.csv
+/Week5/meta_cluster.csv
+/Week7/data/
+/Week3/data/
+/Week3/iris.csv
