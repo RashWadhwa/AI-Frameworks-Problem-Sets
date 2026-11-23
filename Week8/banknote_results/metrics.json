@@ -1,0 +1,24 @@
+{
+  "training_seconds": 3.9106414999696426,
+  "epochs_run": 144,
+  "best_epoch": 114,
+  "train_samples": 808,
+  "validation_samples": 270,
+  "test_samples": 270,
+  "test_bce": 5.7652665418572724e-05,
+  "accuracy": 1.0,
+  "precision_forged": 1.0,
+  "recall_forged": 1.0,
+  "f1_forged": 1.0,
+  "roc_auc": 1.0,
+  "confusion_matrix": [
+    [
+      148,
+      0
+    ],
+    [
+      0,
+      122
+    ]
+  ]
+}
