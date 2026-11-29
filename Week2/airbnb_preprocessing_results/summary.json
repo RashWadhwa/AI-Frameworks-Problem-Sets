@@ -1,0 +1,24 @@
+{
+  "source_file": "C:\\Users\\rashp\\RashWadhwa\\AI-Frameworks\\Exercises\\Week2\\Chipotle\\listings.csv.gz",
+  "raw_rows": 484,
+  "excluded_target_rows": 40,
+  "usable_rows": 444,
+  "input_predictors": 16,
+  "train_rows": 355,
+  "test_rows": 89,
+  "processed_features": 49,
+  "unseen_test_categories": {
+    "property_type": [
+      "Entire vacation home",
+      "Room in aparthotel"
+    ],
+    "room_type": [],
+    "neighbourhood_cleansed": [
+      "TWELFTH WARD"
+    ],
+    "host_is_superhost": []
+  },
+  "target": "price",
+  "seed": 42,
+  "source": "https://insideairbnb.com/get-the-data/"
+}

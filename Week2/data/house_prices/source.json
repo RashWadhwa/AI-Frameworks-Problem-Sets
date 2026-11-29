@@ -1,0 +1,11 @@
+{
+  "id": "42165",
+  "name": "house_prices",
+  "version": "1",
+  "url": "https://openml.org/data/v1/download/21754539/house_prices.arff",
+  "licence": "NA",
+  "original_data_url": "https://www.kaggle.com/c/house-prices-advanced-regression-techniques/overview",
+  "paper_url": "https://www.kaggle.com/c/house-prices-advanced-regression-techniques/overview",
+  "source": "https://www.openml.org/d/42165",
+  "original_competition": "https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques/data"
+}

@@ -1,0 +1,22 @@
+{
+  "source_file": "C:\\Users\\rashp\\RashWadhwa\\AI-Frameworks\\Exercises\\Week2\\data\\house_prices\\train.csv",
+  "raw_rows": 1460,
+  "excluded_target_rows": 0,
+  "input_predictors": 79,
+  "train_rows": 1168,
+  "test_rows": 292,
+  "numeric_predictors": 34,
+  "categorical_predictors": 45,
+  "processed_features": 326,
+  "unseen_test_categories": {
+    "RoofMatl": [
+      "Membran"
+    ],
+    "Electrical": [
+      "Mix"
+    ]
+  },
+  "target": "SalePrice",
+  "seed": 42,
+  "source": "https://www.openml.org/d/42165"
+}
