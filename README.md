@@ -73,6 +73,14 @@ New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.kaggle"
 
 Place the downloaded token file there locally; do not paste the token value into a command, commit `kaggle.json`, or share it in screenshots or logs. Reviewer note: explain why a direct Kaggle download is needed before requesting credentials; it is unnecessary for the included Week 2 dataset and notebook.
 
+If the Kaggle CLI reports that the `six` package is missing, run the optional command documented in [`commands.txt`](commands.txt) from PowerShell:
+
+```powershell
+uv tool install --with six --force kaggle
+```
+
+This reinstalls the Kaggle CLI with `six` available in its tool environment; it is only needed if that missing-package error occurs.
+
 ## Running the work
 
 Open the relevant weekly folder and run its `.ipynb` notebook in order, following the markdown instructions in each notebook. Some exercises expect their supplied data files to remain in the repository's folder structure. Results folders contain generated artifacts from selected exercises; rerun the corresponding notebook to reproduce them.
