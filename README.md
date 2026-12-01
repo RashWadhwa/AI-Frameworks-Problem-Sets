@@ -2,6 +2,9 @@
 
 This repository contains my solutions, exercises, and supporting materials for the weekly problem sets in the **AI Frameworks** module. I used different tools and frameworks for different problems to demonstrate how I can choose and apply an appropriate approach, from logic programming and data preparation to classical machine learning, neural networks, and image processing.
 
+## Name: Rash Paul Wadhwa
+Student ID: 25208400
+
 ## Repository map
 
 The work is grouped by the week or weeks covered. Each folder contains the relevant Jupyter notebooks, code, and, where needed, data or generated results.
@@ -41,7 +44,7 @@ The problems use a range of tools according to the task:
 - **NumPy, pandas, and scikit-learn** for data handling, preprocessing, regression, clustering, and classical classification.
 - **PyTorch and torchvision** for neural-network, image-classification, and CNN exercises.
 - **OpenCV (`opencv-python`)** for image transformations, thresholding, and edge detection.
-- **Matplotlib, seaborn, and Plotly** for visualizing data and results.
+- **Matplotlib, seaborn, and Plotly** for visualising data and results.
 
 ## Setup on Windows (PowerShell)
 
@@ -54,7 +57,7 @@ python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 
-If PowerShell blocks the virtual-environment activation script, allow it for the current PowerShell process and activate again:
+If PowerShell blocks the virtual environment activation script, allow it for the current PowerShell process and activate again:
 
 ```powershell
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process
@@ -79,7 +82,7 @@ If the Kaggle CLI reports that the `six` package is missing, run the optional co
 uv tool install --with six --force kaggle
 ```
 
-This reinstalls the Kaggle CLI with `six` available in its tool environment; it is only needed if that missing-package error occurs.
+This reinstalls the Kaggle CLI with `six` available in its tool environment; you only need it if that missing-package error occurs.
 
 ## Running the work
 
