@@ -1,5 +1,5 @@
 {
-  "source_file": "C:\\Users\\rashp\\RashWadhwa\\AI-Frameworks\\Exercises\\Week2\\Chipotle\\listings.csv.gz",
+  "source_file": "c:\\Users\\rashp\\RashWadhwa\\AI-Frameworks-Problem-Sets\\Week2\\Chipotle\\listings.csv.gz",
   "raw_rows": 484,
   "excluded_target_rows": 40,
   "usable_rows": 444,

@@ -1,4 +1,4 @@
-"""Create a random 5x5 array and replace its maximum value with zero."""
+"""Created a random 5x5 array and replace its maximum value with zero."""
 
 import numpy as np
 
