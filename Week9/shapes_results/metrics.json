@@ -11,7 +11,7 @@
   "batch_size": 32,
   "learning_rate": 0.01,
   "device": "cpu",
-  "training_seconds": 19.581244400003925,
+  "training_seconds": 12.9836656999978,
   "test_loss": 0.016805736862847375,
   "test_accuracy": 0.9916666666666667,
   "balanced_accuracy": 0.9911504424778762,
